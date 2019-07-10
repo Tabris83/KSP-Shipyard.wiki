@@ -4,7 +4,7 @@ Here is where I will be storing my flight proven craft that I use on Stream.
 
 Each Ship will have it's own page dedicated to it which will outline details about each ship.
 
-1. [Constellation Exploration Program](/Constellation.md)
+1. [Constellation Exploration Program](/Constellation)
   1. Crew Modules  
     1. Surface to Orbit
     2. Orbit to Orbit
